@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0075-sort-colors](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0283-move-zeroes/) | Easy |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0075-sort-colors](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0283-move-zeroes/) | Easy |
 ## Math
@@ -37,5 +39,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0075-sort-colors/) | Medium |
 | [0268-missing-number](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0268-missing-number/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
