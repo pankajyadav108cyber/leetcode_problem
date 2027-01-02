@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0189-rotate-array/) | Medium |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0001-two-sum/) | Easy |
 | [0268-missing-number](https://github.com/pankajyadav108cyber/leetcode_problem/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
